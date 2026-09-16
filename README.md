@@ -31,3 +31,11 @@ Try it yourself: `curl https://councilof.ai/api/gspc` — every card, every sign
 
 CSOAI (Council of AI) is the UK's sovereign AI governance measurement body.
 Live board: https://councilof.ai/board — 22 axes measured, signed, verifiable.
+
+---
+
+## See also
+
+- [awesome-csoai-repos](https://github.com/CSOAI-ORG/awesome-csoai-repos) — index of all 41+ CSOAI repos
+- [councilof-ai](https://github.com/CSOAI-ORG/councilof-ai) — main CSOAI repo
+- [councilof.ai](https://councilof.ai) — live measurement board
